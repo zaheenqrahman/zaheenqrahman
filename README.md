@@ -1,7 +1,7 @@
 <h1 align="center">Hey, I'm Zaheen 👋</h1>
 
 <p align="center">
-  Network engineering student.<br>
+  Computer science student focused on Network engineering on security and automation.<br>
   I build network automation tools, data center labs, and cloud APIs.
 </p>
 
