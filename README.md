@@ -33,7 +33,7 @@
 ## Featured projects
 
 ### 🌐 [NetOps Gateway](https://github.com/zaheenqrahman/Network-Operations-Gateway-Health-Compliance)
-REST API that pulls live Cisco Meraki data, checks network health and device compliance, and serves it as JSON. Token-protected, tested with pytest, and auto-deployed to Azure App Service through GitHub Actions.
+REST API Azure hosted App that pulls live Cisco Meraki data, checks network health and device compliance, and serves it as JSON. Token-protected, tested with pytest, and auto-deployed to Azure App Service through GitHub Actions.
 `Python` `Flask` `Meraki API` `Azure` `CI/CD`
 
 ### 🏗️ [DataCenterModel](https://github.com/zaheenqrahman/DataCenterModel)
