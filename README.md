@@ -20,7 +20,6 @@
   <tr>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=py" width="48" alt="Python"><br>Python</td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=flask" width="48" alt="Flask"><br>Flask</td>
-    <td align="center" width="96"><img src="https://skillicons.dev/icons?i=cpp" width="48" alt="C++"><br>C++</td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=java" width="48" alt="Java"><br>Java</td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=bash" width="48" alt="Bash"><br>Bash</td>
     <td align="center" width="96"><img src="https://skillicons.dev/icons?i=linux" width="48" alt="Linux"><br>Linux</td>
