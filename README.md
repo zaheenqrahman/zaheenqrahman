@@ -2,7 +2,7 @@
 
 <p align="center">
   Computer science student focused on networking, automation and security.<br>
-  I build network automation tools, data center labs, and cloud APIs.
+  I build network automation tools, data center labs, and cloud-hosted API applications.
 </p>
 
 ---
