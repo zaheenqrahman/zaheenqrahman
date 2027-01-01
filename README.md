@@ -9,9 +9,9 @@
 
 ## What I work on
 
-- **Network automation** with Python, REST APIs, and Cisco Meraki / ACI sandboxes
-- **Data center design**: VLANs, L3 routing, resilience and failure recovery labs
-- **Cloud and identity**: Azure App Service, GitHub Actions CI/CD, Entra ID
+- **Network automation** Python, REST APIs (Flask/FastAPI), and Cisco Meraki / ACI sandboxes
+- **Data center design**: VLANs, L3 routing, resilience and failure policy recovery 
+- **Cloud and identity**: Azure App Service, GitHub Actions CI/CD, Active Directory
 - **Hands-on security**: reversible, documented hardening with real rollback plans
 
 ## Tech stack
